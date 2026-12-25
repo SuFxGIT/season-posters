@@ -7,29 +7,32 @@
 </p>
 
 <p align="center">
-  <img src="docs/preview.jpg" alt="The four templates: Dexter Season 3 and South Park Season 12" width="900">
+  <img src="docs/preview.jpg" alt="The six templates on Dexter Season 3 and South Park Season 11" width="900">
 </p>
 
 ## Templates
 
 | Template | What it draws |
 |---|---|
-| **Season Numeral** | A huge season number in Bebas Neue, with SEASON spaced out above it and the show title on top |
-| **Season Band** | A colour band across the lower poster with SEASON TWO inside it and the title above. Each season has its own colour (ten, then they repeat); Specials are gold |
-| **Season Corner** | A square tab in the top right corner with S1, S2 … or SP, and the title with SEASON TWO low on the poster |
-| **Season Stack** | Classic Cinzel: the title across the top, and at the bottom SEASON between two thin rules over the number spelled out (ONE, TWELVE …) |
+| **Season Band** | The logo with a slim chip under it holding SEASON TWO, a different colour for each season (ten, then they repeat; gold for Specials) |
+| **Season Corner** | A small S1, S2 … or SP tab in the top right corner and the logo low on the poster. Nothing else |
+| **Season Stack** | The logo across the top, and a small SEASON TWO in spaced Cinzel between two short hairlines at the bottom |
+| **Season Spine** | A thin inset frame line, SEASON 02 running up the right side and the logo at the bottom |
+| **Season Accent** | The logo with SEASON TWO under it in the art's most vivid colour, so each show gets its own accent |
+| **Season Index** | A small editorial block in the top left corner (a short rule, SEASON, 02) and the logo at the bottom |
 
-All four:
+All six:
 
 - **Know the season.** The number comes from Posterama: the season you pick in the editor,
   or each season in turn when you bulk apply with **Seasons only**.
-- **Handle Specials.** Season 0 says SPECIALS (or SP in the corner tab).
-- **Fit long titles.** A title over 15 characters splits onto a smaller second line, at a
+- **Handle Specials.** Season 0 says SPECIALS (SP in Corner and Index).
+- **Fit long titles.** When the title is set as text, one over 15 characters splits onto a smaller second line, at a
   subtitle or before a small word ("Georgie / & Mandy's First Marriage"), and every line
   shrinks to fit the poster width.
-- **Need no logo.** The title is set as text.
-- **Still work on a show poster.** Applied to the show itself, they draw only the title in
-  the same style.
+- **Use the logo.** Turn **Add logo** on when applying. With no logo the title is set as
+  text instead.
+- **Still work on a show poster.** Applied to the show itself, they leave out the season
+  part.
 
 ## Add them to Posterama
 
@@ -44,5 +47,6 @@ season context the templates use (`isSeason`, `seasonNumber`, `seasonLabelWords`
 
 ## Credits
 
-Fonts under the SIL Open Font License, with each license next to its font: Bebas Neue,
-Archivo Black, Cinzel and Nunito Sans.
+Fonts under the SIL Open Font License, with each license next to its font: Archivo Black,
+Bebas Neue, Cinzel and Nunito Sans. The designs take their cues from season sets on
+ThePosterDB.

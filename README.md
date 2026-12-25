@@ -14,10 +14,10 @@
 
 | Template | What it draws |
 |---|---|
-| **Season Band** | The logo with a slim chip under it holding SEASON TWO in white, a different colour for each season (nine, then they repeat; gold for Specials) |
+| **Season Text** | The logo with a clear SEASON TWO under it in white |
 | **Season Corner** | A small S1, S2 … or SP tab in the top right corner and the logo low on the poster. Nothing else |
 | **Season Stack** | The logo across the top, and a small, clear SEASON TWO at the bottom |
-| **Season Spine** | A thin inset frame line, SEASON 02 running up the right side and the logo at the bottom |
+| **Season Spine** | A thin inset frame line with SEASON 02 in bold capitals set into the right-hand line, and the logo at the bottom |
 | **Season Accent** | The logo with SEASON TWO under it in the art's most vivid colour, so each show gets its own accent |
 
 All five:

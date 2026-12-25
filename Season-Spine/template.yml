@@ -1,6 +1,6 @@
 # Season Spine
-# A thin inset frame line, SEASON 02 running up the right side in small spaced
-# capitals (SPECIALS for season 0) and the logo low on the poster. No logo?
+# A thin inset frame line, SEASON 02 running up the right side in clear Nunito
+# Sans capitals (SPECIALS for season 0) and the logo low on the poster. No logo?
 # The title is set in Bebas Neue. On a show poster: frame and logo only.
 # Note: Template ID is determined by the directory name
 
@@ -51,13 +51,13 @@ steps:
       - "-background"
       - "none"
       - "-fill"
-      - "rgba(255,255,255,0.8)"
+      - "rgba(255,255,255,0.92)"
       - "-font"
-      - "{{templateResources}}/fonts/BebasNeue-Regular.ttf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
-      - "34"
+      - "42"
       - "-kerning"
-      - "14"
+      - "8"
       - "label:{{spineText}}"
       - "-trim"
       - "+repage"

@@ -1,11 +1,11 @@
 # Season Stack
 # The logo across the top of the poster and, at the bottom, a small SEASON TWO
-# in spaced Cinzel capitals between two short hairlines. No logo? The title is
+# in clear Nunito Sans capitals. No logo? The title is
 # set in Cinzel at the top. On a show poster: the logo only.
 # Note: Template ID is determined by the directory name
 
 name: "Season Stack"
-description: "Season posters: the logo across the top and a small SEASON TWO between hairlines at the bottom"
+description: "Season posters: the logo across the top and a small SEASON TWO at the bottom"
 version: "2.0"
 author: "SuFx"
 
@@ -213,11 +213,11 @@ steps:
       - "-fill"
       - "white"
       - "-font"
-      - "{{templateResources}}/fonts/Cinzel-Bold.ttf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
-      - "34"
+      - "42"
       - "-kerning"
-      - "12"
+      - "6"
       - "label:{{seasonLabelWords|upper}}"
       - "-trim"
       - "+repage"
@@ -244,15 +244,3 @@ steps:
       - "-compose"
       - "over"
       - "-composite"
-
-  - name: "hairlines"
-    condition: "isSeason"
-    args:
-      - "-fill"
-      - "rgba(255,255,255,0.8)"
-      - "-stroke"
-      - "none"
-      - "-draw"
-      - "rectangle 120,1418 230,1419"
-      - "-draw"
-      - "rectangle 770,1418 880,1419"

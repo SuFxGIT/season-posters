@@ -1,5 +1,5 @@
 # Season Accent
-# The logo low on the poster with SEASON TWO under it in Cinzel, coloured with
+# The logo low on the poster with SEASON TWO under it in Nunito Sans, coloured with
 # the art's most vivid colour, so every show gets its own accent. No logo? The
 # title is set in Cinzel. On a show poster: the logo only.
 # Note: Template ID is determined by the directory name
@@ -278,11 +278,11 @@ steps:
       - "-stroke"
       - "none"
       - "-font"
-      - "{{templateResources}}/fonts/Cinzel-Bold.ttf"
+      - "{{templateResources}}/fonts/NunitoSans-Bold.ttf"
       - "-pointsize"
       - "46"
       - "-kerning"
-      - "6"
+      - "5"
       - "-gravity"
       - "center"
       - "-annotate"

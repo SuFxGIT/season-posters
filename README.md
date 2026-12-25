@@ -7,25 +7,24 @@
 </p>
 
 <p align="center">
-  <img src="docs/preview.jpg" alt="The six templates on Dexter Season 3 and South Park Season 11" width="900">
+  <img src="docs/preview.jpg" alt="The five templates on Dexter Season 3 and South Park Season 11" width="900">
 </p>
 
 ## Templates
 
 | Template | What it draws |
 |---|---|
-| **Season Band** | The logo with a slim chip under it holding SEASON TWO, a different colour for each season (ten, then they repeat; gold for Specials) |
+| **Season Band** | The logo with a slim chip under it holding SEASON TWO in white, a different colour for each season (nine, then they repeat; gold for Specials) |
 | **Season Corner** | A small S1, S2 … or SP tab in the top right corner and the logo low on the poster. Nothing else |
-| **Season Stack** | The logo across the top, and a small SEASON TWO in spaced Cinzel between two short hairlines at the bottom |
+| **Season Stack** | The logo across the top, and a small, clear SEASON TWO at the bottom |
 | **Season Spine** | A thin inset frame line, SEASON 02 running up the right side and the logo at the bottom |
 | **Season Accent** | The logo with SEASON TWO under it in the art's most vivid colour, so each show gets its own accent |
-| **Season Index** | A small editorial block in the top left corner (a short rule, SEASON, 02) and the logo at the bottom |
 
-All six:
+All five:
 
 - **Know the season.** The number comes from Posterama: the season you pick in the editor,
   or each season in turn when you bulk apply with **Seasons only**.
-- **Handle Specials.** Season 0 says SPECIALS (SP in Corner and Index).
+- **Handle Specials.** Season 0 says SPECIALS (SP in the corner tab).
 - **Fit long titles.** When the title is set as text, one over 15 characters splits onto a smaller second line, at a
   subtitle or before a small word ("Georgie / & Mandy's First Marriage"), and every line
   shrinks to fit the poster width.
@@ -48,5 +47,5 @@ season context the templates use (`isSeason`, `seasonNumber`, `seasonLabelWords`
 ## Credits
 
 Fonts under the SIL Open Font License, with each license next to its font: Archivo Black,
-Bebas Neue, Cinzel and Nunito Sans. The designs take their cues from season sets on
+Bebas Neue, Cinzel and Nunito Sans (the season text). The designs take their cues from season sets on
 ThePosterDB.
